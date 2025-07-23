@@ -1,0 +1,7 @@
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+     1692    1691    1692      19312  pty0      197609 09:51:39 /usr/bin/bash
+     1750    1718    1750      21560  pty1      197609 16:05:23 /usr/bin/PS
+     1717       1    1717      31488  ?         197609 16:04:49 /usr/bin/mintty
+     1691       1    1691      12716  ?         197609 09:51:39 /usr/bin/mintty
+     1718    1717    1718       5688  pty1      197609 16:04:49 /usr/bin/bash
+     1714    1692    1714      21848  pty0      197609 09:51:46 /usr/bin/ssh
